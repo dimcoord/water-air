@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.4*%
+%TF.CreationDate,2026-10-12T18:24:39+07:00*%
+%TF.ProjectId,water_quality_double_sided,77617465-725f-4717-9561-6c6974795f64,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.4) date 2026-10-12 18:24:39*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.050000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X82500000Y-51500000D02*
+X126500000Y-51500000D01*
+X126500000Y-118200000D01*
+X82500000Y-118200000D01*
+X82500000Y-51500000D01*
+M02*
